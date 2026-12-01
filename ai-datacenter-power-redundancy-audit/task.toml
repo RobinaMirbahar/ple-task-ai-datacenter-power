@@ -1,0 +1,10 @@
+[task]
+name = "ai-datacenter-power-redundancy-audit"
+discipline = "electrical"
+difficulty = "hard"
+version = "1.0.0"
+
+[resources]
+cpus = 4
+memory_mb = 8192
+timeout_sec = 21600

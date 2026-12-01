@@ -1,0 +1,14 @@
+{
+  "criteria": [
+    {
+      "id": "quantitative_electrical_audit",
+      "weight": 0.75,
+      "description": "Exact numerical accuracy of IT load, failover currents, NEC derated ampacities, minimum compliant conductor sizes, 3-phase voltage drops, N+1 UPS modules, and generator kVA rating in electrical_audit_results.json."
+    },
+    {
+      "id": "commissioning_memo_and_code_compliance",
+      "weight": 0.25,
+      "description": "Clear engineering sign-off memo in commissioning_review_memo.md referencing NEC 215.2, NEC 310.15, NEC 110.14(C), single-bus failover risk, and N+1 UPS/generator sizing."
+    }
+  ]
+}

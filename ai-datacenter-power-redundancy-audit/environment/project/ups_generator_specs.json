@@ -1,0 +1,60 @@
+{
+  "facility_name": "Helios-4 AI Compute Hall",
+  "distribution_voltage_v_ll": 480.0,
+  "phases": 3,
+  "continuous_load_factor": 1.25,
+  "max_feeder_voltage_drop_pct": 3.0,
+  "parallel_sets_per_bus": 3,
+  "row_feeders": [
+    {
+      "row": "Row-A",
+      "one_way_length_ft": 185.0,
+      "current_carrying_conductors_in_conduit": 12,
+      "ambient_temp_c": 40
+    },
+    {
+      "row": "Row-B",
+      "one_way_length_ft": 220.0,
+      "current_carrying_conductors_in_conduit": 12,
+      "ambient_temp_c": 40
+    },
+    {
+      "row": "Row-C",
+      "one_way_length_ft": 260.0,
+      "current_carrying_conductors_in_conduit": 9,
+      "ambient_temp_c": 45
+    },
+    {
+      "row": "Row-D",
+      "one_way_length_ft": 160.0,
+      "current_carrying_conductors_in_conduit": 6,
+      "ambient_temp_c": 35
+    }
+  ],
+  "ambient_correction_factors_90c": {
+    "30": 1.0,
+    "35": 0.96,
+    "40": 0.91,
+    "45": 0.87
+  },
+  "conduit_adjustment_factors": {
+    "3": 1.0,
+    "6": 0.8,
+    "9": 0.7,
+    "12": 0.5
+  },
+  "ups_module_rating_kva": 500.0,
+  "ups_output_pf": 0.95,
+  "ups_efficiency": 0.96,
+  "ups_redundancy": "N+1",
+  "cooling_and_aux_overhead_kw": 420.0,
+  "cooling_pf": 0.9,
+  "generator_step_load_margin": 1.15,
+  "generator_standard_sizes_kva": [
+    2000,
+    2500,
+    3000,
+    3500,
+    4000
+  ]
+}
